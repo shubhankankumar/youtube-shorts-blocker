@@ -1,0 +1,26 @@
+/* Keep in sync with SELECTORS in content.js. Gated on <html> so it applies before <body> exists. */
+
+/* Desktop: feed, search, subscriptions, sidebar, channel pages */
+html.ytsb-active ytd-rich-item-renderer:has(a[href*="/shorts/"]),
+html.ytsb-active ytd-rich-section-renderer:has(a[href*="/shorts/"]),
+html.ytsb-active ytd-rich-shelf-renderer[is-shorts],
+html.ytsb-active ytd-reel-shelf-renderer,
+html.ytsb-active ytd-reel-item-renderer,
+html.ytsb-active ytd-video-renderer:has(a[href*="/shorts/"]),
+html.ytsb-active ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+html.ytsb-active ytd-compact-video-renderer:has(a[href*="/shorts/"]),
+html.ytsb-active grid-shelf-view-model:has(a[href*="/shorts/"]),
+html.ytsb-active ytm-shorts-lockup-view-model,
+html.ytsb-active ytm-shorts-lockup-view-model-v2,
+html.ytsb-active yt-tab-shape[tab-title="Shorts"],
+html.ytsb-active yt-chip-cloud-chip-renderer:has(yt-formatted-string[title="Shorts"]),
+html.ytsb-active ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html.ytsb-active ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+html.ytsb-active ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+/* Mobile: m.youtube.com */
+html.ytsb-active ytm-reel-shelf-renderer,
+html.ytsb-active ytm-rich-item-renderer:has(a[href*="/shorts/"]),
+html.ytsb-active ytm-video-with-context-renderer:has(a[href*="/shorts/"]),
+html.ytsb-active ytm-pivot-bar-item-renderer:has(.pivot-shorts) {
+    display: none !important;
+}
