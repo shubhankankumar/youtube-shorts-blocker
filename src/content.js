@@ -44,7 +44,8 @@ function countBlocked() {
 }
 
 // Hide right away (on by default); storage then corrects it if the user paused.
-apply()
+// Only hide: redirecting here would also redirect users who paused the blocker.
+document.documentElement.classList.add(BLOCKER_CLASS)
 chrome.storage.local.get({ blocked: true }, (result) => {
     blocked = result.blocked
     apply()
